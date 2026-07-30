@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Créateur de CV</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Créateur de CV Intelligent</h1>
+            <p>Je vais vous aider à créer un CV professionnel étape par étape</p>
+        </div>
+        
+        <div class="progress-container">
+            <span class="progress-text">Progression: <span id="progress-text">0%</span></span>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="chat-container">
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message bot-message">
+                        Bonjour ! Je suis votre assistant de création de CV. Commençons par votre nom complet.
+                    </div>
+                </div>
+                
+                <div class="input-area">
+                    <input type="text" id="user-input" placeholder="Tapez votre réponse ici..." autocomplete="off">
+                    <button id="send-btn">Envoyer</button>
+                </div>
+            </div>
+            
+            <div class="cv-preview">
+                <h2>Aperçu de votre CV</h2>
+                <div class="cv" id="cv">
+                    <div class="cv-header">
+                        <h1 id="cv-name">Votre nom</h1>
+                        <p id="cv-title">Poste recherché</p>
+                        <p id="cv-contact">Email | Téléphone | Adresse</p>
+                    </div>
+                    
+                    <div class="cv-section">
+                        <h3>Profil</h3>
+                        <p id="cv-profile">Votre résumé professionnel apparaîtra ici.</p>
+                    </div>
+                    
+                    <div class="cv-section">
+                        <h3>Expérience Professionnelle</h3>
+                        <ul id="cv-experience">
+                            <li>Vos expériences apparaîtront ici.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cv-section">
+                        <h3>Formation</h3>
+                        <ul id="cv-education">
+                            <li>Vos formations apparaîtront ici.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cv-section">
+                        <h3>Compétences</h3>
+                        <ul id="cv-skills">
+                            <li>Vos compétences apparaîtront ici.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cv-section" id="cv-other-section" style="display: none;">
+                        <h3>Autres Informations</h3>
+                        <p id="cv-other"></p>
+                    </div>
+                </div>
+                <button class="download-btn" id="download-btn" style="display: none;">Télécharger le CV (PDF)</button>
+                <button class="restart-btn" id="restart-btn" style="display: none;">Créer un nouveau CV</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
